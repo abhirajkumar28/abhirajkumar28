@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your Name – Designer &amp; Developer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500&display=swap">
+<style>
+:root{--bg:#EEF0F6;--ink:#14213D;--muted:#4B5675;--card:#FFFFFF;--accent:#3A4DFF;--pop:#FFD23F;--line:#CBD1E3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10162B;--ink:#EEF0F6;--muted:#A9B2CF;--card:#1A2240;--accent:#8E9BFF;--pop:#FFD23F;--line:#2C3560}}
+:root[data-theme="dark"]{--bg:#10162B;--ink:#EEF0F6;--muted:#A9B2CF;--card:#1A2240;--accent:#8E9BFF;--pop:#FFD23F;--line:#2C3560}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.4rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.4rem 0;font-weight:500}
+nav div{display:flex;gap:1.4rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:2.5rem;align-items:center;padding:3rem 0 5rem}
+.hero h1{font-size:clamp(2.8rem,8vw,6rem);font-weight:800;letter-spacing:-.03em}
+.hero h1 span{background:linear-gradient(transparent 62%,var(--pop) 62%)}
+.hero p{max-width:34ch;color:var(--muted);font-size:1.2rem;margin:1.4rem 0 2rem}
+.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:.85rem 1.5rem;border-radius:999px;text-decoration:none;font-weight:500}
+.btn:hover{background:var(--accent);color:#fff}
+.photo{aspect-ratio:4/5;border-radius:2rem 2rem 8rem 2rem;background:var(--accent);display:grid;place-items:center;overflow:hidden;color:#fff;text-align:center;padding:1rem}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo b{font:800 5rem "Bricolage Grotesque",sans-serif;display:block}
+section{padding:3rem 0}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:2rem;letter-spacing:-.02em}
+.work{display:grid;gap:1.4rem}
+.proj{display:grid;grid-template-columns:1fr 1.2fr;gap:1.6rem;background:var(--card);border:1px solid var(--line);border-radius:1.4rem;padding:1.2rem}
+.proj:nth-child(even){grid-template-columns:1.2fr 1fr}
+.proj:nth-child(even) .thumb{order:2}
+.thumb{min-height:200px;border-radius:.9rem;display:grid;place-items:center;font:700 1.3rem "Bricolage Grotesque",sans-serif;color:#fff}
+.t1{background:var(--accent)}.t2{background:#14213D}.t3{background:#E4572E}
+.proj h3{font-size:1.7rem;margin-bottom:.6rem}
+.proj p{margin:.3rem 0;color:var(--muted)}
+.proj p b{color:var(--ink)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.about p{margin:0 0 1rem;max-width:60ch}
+.skills{display:flex;flex-wrap:wrap;gap:.6rem;align-content:flex-start;padding:0;margin:0;list-style:none}
+.skills li{border:1.5px solid var(--ink);border-radius:999px;padding:.35rem 1rem}
+.contact{text-align:center;padding:5rem 0}
+.contact a.mail{font:800 clamp(1.6rem,6vw,3.4rem) "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;text-decoration-color:var(--pop);text-decoration-thickness:6px;text-underline-offset:8px;word-break:break-word}
+.links{display:flex;gap:1.4rem;justify-content:center;margin-top:1.6rem}
+footer{text-align:center;color:var(--muted);padding:1rem 0 2rem;font-size:.9rem}
+@media (max-width:760px){.hero,.about,.proj,.proj:nth-child(even){grid-template-columns:1fr}.proj:nth-child(even) .thumb{order:0}.photo{max-width:320px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><strong>Your Name</strong><div><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+  <div>
+    <h1>Hi, I’m <span>Your Name</span>.</h1>
+    <p>I design and build clear, friendly websites and apps that people enjoy using.</p>
+    <a class="btn" href="#work">See my work</a>
+  </div>
+  <!-- Replace the block below with: <div class="photo"><img src="your-photo.jpg" alt="Your Name"></div> -->
+  <div class="photo" role="img" aria-label="Photo placeholder"><div><b>YN</b>Your photo goes here</div></div>
+</header>
+
+<section id="work">
+  <h2>Selected work</h2>
+  <div class="work">
+    <article class="proj">
+      <div class="thumb t1">Project one</div>
+      <div><h3>Project one</h3>
+        <p><b>Problem:</b> What people struggled with.</p>
+        <p><b>What I did:</b> Your role, tools, and key decisions.</p>
+        <p><b>Result:</b> A number or outcome, like “40% faster checkout”.</p></div>
+    </article>
+    <article class="proj">
+      <div class="thumb t2">Project two</div>
+      <div><h3>Project two</h3>
+        <p><b>Problem:</b> What people struggled with.</p>
+        <p><b>What I did:</b> Your role, tools, and key decisions.</p>
+        <p><b>Result:</b> A number or outcome.</p></div>
+    </article>
+    <article class="proj">
+      <div class="thumb t3">Project three</div>
+      <div><h3>Project three</h3>
+        <p><b>Problem:</b> What people struggled with.</p>
+        <p><b>What I did:</b> Your role, tools, and key decisions.</p>
+        <p><b>Result:</b> A number or outcome.</p></div>
+    </article>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div>
+    <h2>About me</h2>
+    <p>Write two or three short sentences here: who you are, where you’re based, and what you care about in your work.</p>
+    <p>Add one personal detail, like a hobby, so visitors remember you.</p>
+  </div>
+  <ul class="skills" aria-label="Skills">
+    <li>UI design</li><li>Figma</li><li>HTML &amp; CSS</li><li>JavaScript</li><li>Vibe coding</li><li>Branding</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let’s work together</h2>
+  <a class="mail" href="mailto:you@example.com">you@example.com</a>
+  <div class="links"><a href="#">LinkedIn</a><a href="#">GitHub</a><a href="#">Instagram</a></div>
+</section>
+<footer>© 2026 Your Name</footer>
+</div>
+</body>
+</html>
